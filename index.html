@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -5,27 +6,62 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO 1: 브라우저 탭에 보일 제목 -->
   <title>내 과제 아카이브</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="archive">
 
-  <!-- TODO 2: 이름 -->
-  <h1>백채윤의 과제 아카이브</h1>
+  <main class="container">
+    <!-- TODO 2: 이름 -->
+    <header class="hero">
+      <p class="eyebrow">2026 — 2 / INFORMATION & CULTURE TECHNOLOGY</p>
+      <h1>백채윤의<br>과제 아카이브<span class="accent">.</span></h1>
 
-  <!-- TODO 3: 한 줄 소개 -->
-  <p>2026-2 정보문화기술입문 p5.js 과제 모음입니다.</p>
+      <!-- TODO 3: 한 줄 소개 -->
+      <p class="intro">2026-2 정보문화기술입문 p5.js 과제 모음입니다.</p>
+    </header>
 
-  <!-- 과제 목록: href 는 과제 폴더 이름과 똑같이 (대소문자까지) -->
-  <ul>
-    <!-- TODO 4: 과제 1 제목 -->
-    <li><a href="assignment1/">Assignment 1 - Draw a doll</a></li>
+    <section class="assignments">
+      <div class="section-heading">
+        <h2>Selected Works</h2>
+        <span class="count">03 PROJECTS</span>
+      </div>
 
-    <!-- TODO 5: 과제 2 제목 -->
-    <li><a href="assignment2/">Assignment 2 - Loud classroom</a></li>
+      <!-- 과제 목록: href 는 과제 폴더 이름과 똑같이 (대소문자까지) -->
+      <ul class="assignment-list">
+        <!-- TODO 4: 과제 1 제목 -->
+        <li>
+          <a href="assignment1/" class="assignment-link">
+            <span class="assignment-number">01</span>
+            <span class="assignment-title">Assignment 1 - Draw a doll</span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
 
-    <!--(선택) 과제 3을 추가할 때: 아래 줄의 주석을 풀고, assignment3 폴더를 넣는다 -->
-    <li><a href="assignment3/">Assignment 3 - Make takoyaki</a></li>
-  
-  </ul>
+        <!-- TODO 5: 과제 2 제목 -->
+        <li>
+          <a href="assignment2/" class="assignment-link">
+            <span class="assignment-number">02</span>
+            <span class="assignment-title">Assignment 2 - Loud classroom</span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+
+        <!--(선택) 과제 3을 추가할 때: 아래 줄의 주석을 풀고, assignment3 폴더를 넣는다 -->
+        <li>
+          <a href="assignment3/" class="assignment-link">
+            <span class="assignment-number">03</span>
+            <span class="assignment-title">Assignment 3 - Make takoyaki</span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <span>CHAeyun BAEK</span>
+      <span>CREATIVE CODING ARCHIVE © 2026</span>
+    </footer>
+  </main>
 
 </body>
 </html>
