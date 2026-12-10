@@ -1,12 +1,13 @@
 
 /* ------------------------------
    1. 기본 설정 및 컬러 시스템
-   ------------------------------ */
+------------------------------ */
+
 :root {
   --bg: #101311;
   --surface: #191e1a;
   --text: #f1f1e9;
-  --muted: #9a a49a;
+  --muted: #9aa49a;
   --accent: #c6f36b;
   --line: rgba(241, 241, 233, 0.16);
 }
@@ -28,17 +29,21 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+
 /* ------------------------------
    2. 페이지 전체 레이아웃
-   ------------------------------ */
+------------------------------ */
+
 .container {
   width: min(100% - 64px, 1080px);
   margin: 0 auto;
 }
 
+
 /* ------------------------------
    3. 메인 제목 영역
-   ------------------------------ */
+------------------------------ */
+
 .hero {
   padding: 100px 0 88px;
   border-bottom: 1px solid var(--line);
@@ -74,9 +79,11 @@ h1 {
   word-break: keep-all;
 }
 
+
 /* ------------------------------
-   4. 과제 목록 제목
-   ------------------------------ */
+   4. 프로젝트 목록 제목
+------------------------------ */
+
 .assignments {
   padding: 64px 0 80px;
 }
@@ -103,9 +110,11 @@ h1 {
   letter-spacing: 0.12em;
 }
 
+
 /* ------------------------------
-   5. 카드형 과제 링크
-   ------------------------------ */
+   5. 프로젝트 목록
+------------------------------ */
+
 .assignment-list {
   margin: 0;
   padding: 0;
@@ -116,6 +125,11 @@ h1 {
 .assignment-list li {
   border-bottom: 1px solid var(--line);
 }
+
+
+/* ------------------------------
+   6. 프로젝트 링크
+------------------------------ */
 
 .assignment-link {
   display: grid;
@@ -138,6 +152,18 @@ h1 {
   font-variant-numeric: tabular-nums;
 }
 
+
+/* ------------------------------
+   7. 프로젝트 제목 및 설명
+------------------------------ */
+
+.assignment-info {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
 .assignment-title {
   font-size: clamp(16px, 2.5vw, 23px);
   font-weight: 600;
@@ -145,6 +171,20 @@ h1 {
   line-height: 1.5;
   overflow-wrap: anywhere;
 }
+
+.assignment-description {
+  color: #929b90;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+
+
+/* ------------------------------
+   8. 화살표 및 호버 효과
+------------------------------ */
 
 .arrow {
   justify-self: end;
@@ -155,7 +195,6 @@ h1 {
     transform 180ms ease;
 }
 
-/* 마우스를 올리거나 키보드로 링크에 접근했을 때 */
 .assignment-link:hover,
 .assignment-link:focus-visible {
   padding-right: 14px;
@@ -174,9 +213,36 @@ h1 {
   outline-offset: -2px;
 }
 
+
 /* ------------------------------
-   6. 하단 푸터
-   ------------------------------ */
+   9. PDF 보조 링크
+------------------------------ */
+
+.assignment-extra {
+  padding: 0 20px 18px 104px;
+  margin-top: -12px;
+}
+
+.assignment-extra a {
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  opacity: 0.8;
+  transition: opacity 180ms ease;
+}
+
+.assignment-extra a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+
+/* ------------------------------
+   10. 하단 푸터
+------------------------------ */
+
 .footer {
   display: flex;
   justify-content: space-between;
@@ -190,10 +256,13 @@ h1 {
   line-height: 1.8;
 }
 
+
 /* ------------------------------
-   7. 모바일 반응형 설정
-   ------------------------------ */
+   11. 모바일 반응형 설정
+------------------------------ */
+
 @media (max-width: 600px) {
+
   .container {
     width: calc(100% - 40px);
   }
@@ -240,6 +309,10 @@ h1 {
     font-size: 16px;
   }
 
+  .assignment-description {
+    font-size: 11px;
+  }
+
   .arrow {
     font-size: 20px;
   }
@@ -250,6 +323,11 @@ h1 {
     padding-left: 12px;
   }
 
+  .assignment-extra {
+    padding-left: 50px;
+    padding-bottom: 16px;
+  }
+
   .footer {
     flex-direction: column;
     gap: 6px;
@@ -257,8 +335,13 @@ h1 {
   }
 }
 
-/* 움직임 줄이기를 선호하는 사용자 배려 */
+
+/* ------------------------------
+   12. 움직임 줄이기 설정
+------------------------------ */
+
 @media (prefers-reduced-motion: reduce) {
+
   html {
     scroll-behavior: auto;
   }
