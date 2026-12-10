@@ -2,167 +2,66 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101311">
-  <title>PROJECT ARCHIVE</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- TODO 1: 브라우저 탭에 보일 제목 -->
+  <title>내 과제 아카이브</title>
   <link rel="stylesheet" href="style.css">
 </head>
+<body class="archive">
 
-<body>
   <main class="container">
-
-    <!-- 메인 타이틀 -->
+    <!-- TODO 2: 이름 -->
     <header class="hero">
-      <p class="eyebrow">PROJECT ARCHIVE · 2026</p>
+      <p class="eyebrow">2026 — 2 / INFORMATION & CULTURE TECHNOLOGY</p>
+      <h1>백채윤의<br>과제 아카이브<span class="accent">.</span></h1>
 
-      <h1>
-        Making<br>
-        <span class="accent">Things</span><br>
-        Meaningful.
-      </h1>
-
-      <p class="intro">
-        다양한 매체와 기술을 활용해 아이디어를 탐색하고 구현한 프로젝트 아카이브입니다.
-      </p>
+      <!-- TODO 3: 한 줄 소개 -->
+      <p class="intro">2026-2 정보문화기술입문 p5.js 과제 모음입니다.</p>
     </header>
 
-    <!-- 프로젝트 목록 -->
     <section class="assignments">
-
       <div class="section-heading">
-        <h2>Selected Projects</h2>
-        <span class="count">01 — 05 / 2026</span>
+        <h2>Selected Works</h2>
+        <span class="count">03 PROJECTS</span>
       </div>
 
+      <!-- 과제 목록: href 는 과제 폴더 이름과 똑같이 (대소문자까지) -->
       <ul class="assignment-list">
-
-        <!-- 01. 햄버거 먹여줘 -->
+        <!-- TODO 4: 과제 1 제목 -->
         <li>
-          <a
-            href="./videos/hamburger.mp4"
-            class="assignment-link"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a href="assignment1/" class="assignment-link">
             <span class="assignment-number">01</span>
-
-            <div class="assignment-info">
-              <span class="assignment-title">햄버거 먹여줘</span>
-              <span class="assignment-description">
-                AI에게 햄버거를 먹여 달라고 요청하는 상황을 활용한 AI 영상 프로젝트
-              </span>
-            </div>
-
-            <span class="arrow">↗</span>
+            <span class="assignment-title">Assignment 1 - Draw a doll</span>
+            <span class="arrow" aria-hidden="true">↗</span>
           </a>
         </li>
 
-        <!-- 02. 우리는 어디에 묻고 있을까? -->
+        <!-- TODO 5: 과제 2 제목 -->
         <li>
-          <a
-            href="https://where-we-ask.vercel.app/"
-            class="assignment-link"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a href="assignment2/" class="assignment-link">
             <span class="assignment-number">02</span>
-
-            <div class="assignment-info">
-              <span class="assignment-title">우리는 어디에 묻고 있을까?</span>
-              <span class="assignment-description">
-                AI 도래 이후 검색 수단의 변화를 시각화한 사회 연구 프로젝트
-              </span>
-            </div>
-
-            <span class="arrow">↗</span>
+            <span class="assignment-title">Assignment 2 - Loud classroom</span>
+            <span class="arrow" aria-hidden="true">↗</span>
           </a>
         </li>
 
-        <!-- 03. 개인 클라우드 다크데이터 저감 -->
+        <!--(선택) 과제 3을 추가할 때: 아래 줄의 주석을 풀고, assignment3 폴더를 넣는다 -->
         <li>
-          <a
-            href="https://eunjin-you.github.io/-cloud_cleaning/"
-            class="assignment-link"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a href="assignment3/" class="assignment-link">
             <span class="assignment-number">03</span>
-
-            <div class="assignment-info">
-              <span class="assignment-title">
-                개인 클라우드 다크데이터 저감을 위한 HCI 연구
-              </span>
-              <span class="assignment-description">
-                개인 클라우드의 다크데이터 문제를 해결하기 위한 HCI 연구 및 인터랙티브 웹 프로젝트
-              </span>
-            </div>
-
-            <span class="arrow">↗</span>
-          </a>
-
-          <div class="assignment-extra">
-            <a
-              href="./pdfs/cloud-cleaning-research.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              RESEARCH REPORT PDF ↗
-            </a>
-          </div>
-        </li>
-
-        <!-- 04. Quiet Neighborhood -->
-        <li>
-          <a
-            href="https://chaeyoon-bk.github.io/quiet-neighborhood-web/"
-            class="assignment-link"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span class="assignment-number">04</span>
-
-            <div class="assignment-info">
-              <span class="assignment-title">Quiet Neighborhood</span>
-              <span class="assignment-description">
-                일상 속 도시 소음을 음악적 사운드스케이프로 재구성하는 인터랙티브 웹 프로젝트
-              </span>
-            </div>
-
-            <span class="arrow">↗</span>
+            <span class="assignment-title">Assignment 3 - Make takoyaki</span>
+            <span class="arrow" aria-hidden="true">↗</span>
           </a>
         </li>
-
-        <!-- 05. Wow Signal -->
-        <li>
-          <a
-            href="https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/"
-            class="assignment-link"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span class="assignment-number">05</span>
-
-            <div class="assignment-info">
-              <span class="assignment-title">Wow Signal</span>
-              <span class="assignment-description">
-                우리가 외계인을 만난다면? 웹캠 물체 인식 기반 실시간 채팅 게임
-              </span>
-            </div>
-
-            <span class="arrow">↗</span>
-          </a>
-        </li>
-
       </ul>
     </section>
 
-    <!-- 푸터 -->
     <footer class="footer">
-      <span>PROJECT ARCHIVE · 2026</span>
-      <span>IDEAS INTO EXPERIENCES.</span>
+      <span>CHAeyun BAEK</span>
+      <span>CREATIVE CODING ARCHIVE © 2026</span>
     </footer>
-
   </main>
+
 </body>
 </html>
