@@ -16,7 +16,7 @@ function preload() {
     "header"
   );
 
-  harryFont = loadFont("fonts/HARRYP.TTF");
+  harryFont = loadFont("fonts/HARRYP.ttf");
 }
 
 function setup() {

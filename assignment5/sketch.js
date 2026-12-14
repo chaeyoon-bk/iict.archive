@@ -164,7 +164,7 @@ function drawHeader(){
   textStyle(NORMAL);
   textSize(10);
   fill(130,105,73);
-  text("기호를 드래그해서 반응을 만들어보세요.",450,57);
+  text("기호를 드래그해서 반응을 반들어보세요.",450,57);
 
   stroke(214, 206, 190);
   line(20,78,880,78);
